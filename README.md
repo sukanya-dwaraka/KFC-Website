@@ -1,16 +1,33 @@
-# React + Vite
+# KFC Website UI Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive KFC-inspired landing page built using React.js for UI practice and frontend development learning.
 
-Currently, two official plugins are available:
+## Live Demo
+https://kfc-website-omega.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## GitHub Repository
+https://github.com/sukanya-dwaraka/KFC-Website
 
-## React Compiler
+## Features
+- Responsive landing page
+- Modern UI design
+- Navigation bar
+- Hero section
+- Clean layout
+- React component structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
+- React.js
+- CSS3
+- JavaScript
+- Vite
+- HTML5
 
-## Expanding the ESLint configuration
+## Purpose of the Project
+This project was created to improve frontend development skills and practice building responsive user interfaces using React.js.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+Clone the repository:
+```bash
+git clone https://github.com/sukanya-dwaraka/KFC-Website.git
